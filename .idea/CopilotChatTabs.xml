@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotChatTabs">
+    <option name="completionTestTabDelete" value="false" />
+    <option name="crTabDelete" value="true" />
+    <option name="selectedChatTabId" value="019d46edd55170dea5024f2de7aec3fe" />
+    <option name="tabConversationMap">
+      <map>
+        <entry key="019d46edd55170dea5024f2de7aec3fe" value="019d6ccd0f6d74c3b2e1ca13a6c9c873" />
+      </map>
+    </option>
+    <option name="unitTestTabDelete" value="true" />
+  </component>
+</project>
